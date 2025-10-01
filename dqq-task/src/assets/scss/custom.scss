@@ -1,0 +1,13 @@
+// 1. Define custom colors before importing Bootstrap
+$primary: #24A259;
+$secondary: #ff6f61;
+
+// Define a completely new color
+$theme-colors: (
+    "primary": $primary,
+    "secondary": $secondary,
+    "custom-blue": #4a90e2
+);
+
+// 2. Import Bootstrap
+@import "bootstrap/scss/bootstrap";
